@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Evaluación de Desempeño</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; margin: 24px; }
+    h1 { margin-bottom: 8px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ddd; padding: 8px; }
+    th { background: #f6f6f6; text-align: left; }
+    tfoot td { font-weight: 600; background: #fafafa; }
+    .controls { margin: 12px 0 16px; display: flex; gap: 8px; }
+    .btn { padding: 8px 12px; border: 1px solid #888; background: #fff; cursor: pointer; border-radius: 6px; }
+    .btn:hover { background: #f0f0f0; }
+    .nota-select { width: 100%; }
+    .nombre-input { width: 100%; }
+    .del-btn { color: #b00020; border-color: #b00020; }
+  </style>
+</head>
+<body>
+  <h1>Evaluación de Desempeño</h1>
+  <p>Selecciona la nota por competencia. El total se suma en <strong>PUNTAJE OBTENIDO</strong>.</p>
+
+  <div class="controls">
+    <button id="addRowBtn" class="btn">Agregar competencia</button>
+    <button id="resetBtn" class="btn">Limpiar notas</button>
+  </div>
+
+  <table aria-label="Tabla de evaluación">
+    <thead>
+      <tr>
+        <th style="width:50%">Competencia</th>
+        <th style="width:20%">Nota</th>
+        <th style="width:20%">Observaciones</th>
+        <th style="width:10%">Acción</th>
+      </tr>
+    </thead>
+    <tbody id="competenciasBody">
+      <!-- Filas dinámicas -->
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3">PUNTAJE OBTENIDO</td>
+        <td><span id="totalPuntaje">0</span></td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <script>
+    // Configuración: escala de notas (ajusta según necesites)
+    const NOTA_MIN = 0;
+    const NOTA_MAX = 5;
+    const COMPETENCIAS_INICIALES = [
+      "Comunicación",
+      "Trabajo en equipo",
+      "Orientación a resultados"
+    ];
+
+    const body = document.getElementById("competenciasBody");
+    const totalEl = document.getElementById("totalPuntaje");
+    const addRowBtn = document.getElementById("addRowBtn");
+    const resetBtn = document.getElementById("resetBtn");
+
+    function crearSelectNotas() {
+      const select = document.createElement("select");
+      select.className = "nota-select";
+      for (let n = NOTA_MIN; n <= NOTA_MAX; n++) {
+        const opt = document.createElement("option");
+        opt.value = String(n);
+        opt.textContent = String(n);
+        select.appendChild(opt);
+      }
+      select.addEventListener("change", actualizarTotal);
+      return select;
+    }
+
+    function crearFila(nombre = "") {
+      const tr = document.createElement("tr");
+
+      // Columna: Competencia
+      const tdNombre = document.createElement("td");
+      const inputNombre = document.createElement("input");
+      inputNombre.type = "text";
+      inputNombre.className = "nombre-input";
+      inputNombre.placeholder = "Nombre de la competencia";
+      inputNombre.value = nombre;
+      tdNombre.appendChild(inputNombre);
+
+      // Columna: Nota
+      const tdNota = document.createElement("td");
+      const selectNota = crearSelectNotas();
+      tdNota.appendChild(selectNota);
+
+      // Columna: Observaciones
+      const tdObs = document.createElement("td");
+      const inputObs = document.createElement("input");
+      inputObs.type = "text";
+      inputObs.placeholder = "Opcional";
+      inputObs.style.width = "100%";
+      tdObs.appendChild(inputObs);
+
+      // Columna: Acción (Eliminar)
+      const tdAccion = document.createElement("td");
+      const delBtn = document.createElement("button");
+      delBtn.textContent = "Eliminar";
+      delBtn.className = "btn del-btn";
+      delBtn.addEventListener("click", () => {
+        tr.remove();
+        actualizarTotal();
+      });
+      tdAccion.appendChild(delBtn);
+
+      tr.appendChild(tdNombre);
+      tr.appendChild(tdNota);
+      tr.appendChild(tdObs);
+      tr.appendChild(tdAccion);
+
+      body.appendChild(tr);
+    }
+
+    function actualizarTotal() {
+      let total = 0;
+      body.querySelectorAll(".nota-select").forEach(sel => {
+        const v = Number(sel.value);
+        if (!Number.isNaN(v)) total += v;
+      });
+      totalEl.textContent = String(total);
+    }
+
+    addRowBtn.addEventListener("click", () => {
+      crearFila("");
+    });
+
+    resetBtn.addEventListener("click", () => {
+      body.querySelectorAll(".nota-select").forEach(sel => sel.value = String(NOTA_MIN));
+      actualizarTotal();
+    });
+
+    // Inicializar con competencias por defecto
+    COMPETENCIAS_INICIALES.forEach(c => crearFila(c));
+    actualizarTotal();
+  </script>
+</body>
+</html>
