@@ -1,0 +1,286 @@
+{
+  "cuadro1": [
+    {
+      "nombre": "Comunicación",
+      "preguntas": [
+        {
+          "puntos": 5,
+          "descripcion": "Se comunica efectivamente y en el momento preciso. Explica correctamente. Alta escucha y asertividad"
+        },
+        {
+          "puntos": 4,
+          "descripcion": "Comunicación eficiente. A veces necesita tiempo para explicar. Escucha con atención."
+        },
+        {
+          "puntos": 3,
+          "descripcion": "A veces se comunica efectivamente. Necesita ayuda para explicar. Escucha activa."
+        },
+        {
+          "puntos": 2,
+          "descripcion": "Con mucha ayuda se comunica efectivamente. Necesita entrenamiento. Escucha interferida."
+        },
+        {
+          "puntos": 1,
+          "descripcion": "No logra comunicación efectiva ni explicar correctamente. No escucha ni comprende."
+        }
+      ]
+    },
+    {
+      "nombre": "Tolerancia a la presión",
+      "preguntas": [
+        {
+          "puntos": 5,
+          "descripcion": "Alto desempeño en situaciones exigentes. Maneja tiempos productivamente. Mantiene compostura."
+        },
+        {
+          "puntos": 4,
+          "descripcion": "Trabaja con determinación ante cambios. Se adapta a situaciones distintas."
+        },
+        {
+          "puntos": 3,
+          "descripcion": "Perseverante en momentos difíciles. A veces necesita ayuda para comprender cambios."
+        },
+        {
+          "puntos": 2,
+          "descripcion": "Actúa según decisiones superiores. Desempeño afectado en situaciones conflictivas."
+        },
+        {
+          "puntos": 1,
+          "descripcion": "No logra trabajar efectivamente ante situaciones cambiantes."
+        }
+      ]
+    },
+    {
+      "nombre": "Planificación y Organización",
+      "preguntas": [
+        {
+          "puntos": 5,
+          "descripcion": "Se anticipa a obstáculos. Establece prioridades efectivamente. Ajuste fácil a solicitudes."
+        },
+        {
+          "puntos": 4,
+          "descripcion": "Proactivo ante problemas. Mayoría de veces prioriza eficientemente."
+        },
+        {
+          "puntos": 3,
+          "descripcion": "Atento a obstáculos. Con ayuda los maneja. Con supervisión establece prioridades."
+        },
+        {
+          "puntos": 2,
+          "descripcion": "Supera obstáculos con esfuerzo y ayuda. Prioriza con supervisión constante."
+        },
+        {
+          "puntos": 1,
+          "descripcion": "No supera obstáculos. No llega a las metas."
+        }
+      ]
+    },
+    {
+      "nombre": "Iniciativa",
+      "preguntas": [
+        {
+          "puntos": 5,
+          "descripcion": "Responde con rapidez y eficacia ante nuevos requerimientos. Idea soluciones nuevas."
+        },
+        {
+          "puntos": 4,
+          "descripcion": "Se esfuerza por responder rápido y eficiente. Con supervisión encuentra soluciones nuevas."
+        },
+        {
+          "puntos": 3,
+          "descripcion": "Responde rápido pero eficiencia afectada. Con mucha ayuda encuentra soluciones."
+        },
+        {
+          "puntos": 2,
+          "descripcion": "Responde rápido pero eficiencia afectada. Necesita ayuda para implementar soluciones."
+        },
+        {
+          "puntos": 1,
+          "descripcion": "No responde rápido. No encuentra ni implementa soluciones nuevas."
+        }
+      ]
+    },
+    {
+      "nombre": "Trabajo en equipo",
+      "preguntas": [
+        {
+          "puntos": 5,
+          "descripcion": "Compromiso armonía y cooperación total. Escucha y analiza opiniones. Aporta ideas."
+        },
+        {
+          "puntos": 4,
+          "descripcion": "Actitud para metas comunes compromiso y cooperación. Escucha y se ajusta a decisiones."
+        },
+        {
+          "puntos": 3,
+          "descripcion": "Actitud para metas comunes. Escucha opiniones pero a veces necesita apoyo para ajustarse."
+        },
+        {
+          "puntos": 2,
+          "descripcion": "A veces presenta actitud positiva. Con mucha ayuda comprende decisiones."
+        },
+        {
+          "puntos": 1,
+          "descripcion": "No se visualiza buena actitud. No escucha opiniones."
+        }
+      ]
+    },
+    {
+      "nombre": "Conocimientos Técnicos",
+      "preguntas": [
+        {
+          "puntos": 5,
+          "descripcion": "Conoce teórica y prácticamente todo para realizar su trabajo con eficacia."
+        },
+        {
+          "puntos": 4,
+          "descripcion": "Cuenta con conocimientos necesarios de qué cómo y para qué hace su trabajo."
+        },
+        {
+          "puntos": 3,
+          "descripcion": "Tiene ciertos conocimientos pero necesita ayuda para comprender a cabalidad."
+        },
+        {
+          "puntos": 2,
+          "descripcion": "Con mucha ayuda logra comprender el objetivo de sus tareas."
+        },
+        {
+          "puntos": 1,
+          "descripcion": "No posee conocimientos de su cargo."
+        }
+      ]
+    },
+    {
+      "nombre": "Compromiso con la Institución",
+      "preguntas": [
+        {
+          "puntos": 5,
+          "descripcion": "Trabaja motus propio. Predispuesto fuera de horario. Excelente atención al cliente. Se identifica y participa."
+        },
+        {
+          "puntos": 4,
+          "descripcion": "Trabaja motus propio. Predispuesto fuera de horario. Atiende clientes. Participa en actividades."
+        },
+        {
+          "puntos": 3,
+          "descripcion": "Trabaja con indicaciones. Predispuesto fuera de horario. Acepta participar con insistencia."
+        },
+        {
+          "puntos": 2,
+          "descripcion": "Necesita indicaciones constantes. A veces predispuesto. Participa con insistencia."
+        },
+        {
+          "puntos": 1,
+          "descripcion": "Necesita seguimiento constante. No predispuesto. No participa."
+        }
+      ]
+    },
+    {
+      "nombre": "Calidad del Trabajo",
+      "preguntas": [
+        {
+          "puntos": 5,
+          "descripcion": "Trabajos de calidad y excelencia. Referente en mejoramiento continuo."
+        },
+        {
+          "puntos": 4,
+          "descripcion": "Actitud predispuesta a la calidad. Busca mejoramiento continuo."
+        },
+        {
+          "puntos": 3,
+          "descripcion": "Con ayuda demuestra calidad en trabajos."
+        },
+        {
+          "puntos": 2,
+          "descripcion": "En ocasiones y con supervisión alcanza el estándar de calidad."
+        },
+        {
+          "puntos": 1,
+          "descripcion": "No logra la calidad esperada."
+        }
+      ]
+    },
+    {
+      "nombre": "Relacionamiento Interpersonal",
+      "preguntas": [
+        {
+          "puntos": 5,
+          "descripcion": "Actitud cálida. Mantiene buenos vínculos. Reconocido por buen relacionamiento. Promueve buen clima."
+        },
+        {
+          "puntos": 4,
+          "descripcion": "Interacciones positivas. Amable y respetuoso con todos. Promueve buen clima."
+        },
+        {
+          "puntos": 3,
+          "descripcion": "Empático. Interactúa con diferentes personas. Promueve buen clima."
+        },
+        {
+          "puntos": 2,
+          "descripcion": "Actitud positiva para intercambio. Contribuye al buen clima."
+        },
+        {
+          "puntos": 1,
+          "descripcion": "Dificultades para interactuar. No colabora con el clima laboral."
+        }
+      ]
+    }
+  ],
+  "cuadro2": [
+    {
+      "nombre": "Respeto",
+      "preguntas": [
+        {
+          "puntos": 5,
+          "descripcion": "Cumple 100%. Conducta refleja todo lo estipulado en Respeto."
+        },
+        {
+          "puntos": 3,
+          "descripcion": "En ocasiones presenta conductas orientadas al Respeto"
+        },
+        {
+          "puntos": 0,
+          "descripcion": "No presenta conductas orientadas al Respeto."
+        }
+      ]
+    },
+    {
+      "nombre": "Puntualidad",
+      "preguntas": [
+        {
+          "puntos": 5,
+          "descripcion": "Cumple 100%. Conducta refleja todo lo estipulado en Puntualidad."
+        },
+        {
+          "puntos": 2,
+          "descripcion": "En ocasiones presenta conductas orientadas a la Puntualidad."
+        },
+        {
+          "puntos": 0,
+          "descripcion": "No presenta conductas orientadas a la Puntualidad."
+        }
+      ]
+    },
+    {
+      "nombre": "Presentación Personal",
+      "preguntas": [
+        {
+          "puntos": 5,
+          "descripcion": "Cumple 100%. Conducta refleja todo lo estipulado."
+        },
+        {
+          "puntos": 3,
+          "descripcion": "Casi siempre presenta conductas orientadas a lo estipulado."
+        },
+        {
+          "puntos": 2,
+          "descripcion": "En ocasiones presenta conductas orientadas a lo estipulado."
+        },
+        {
+          "puntos": 0,
+          "descripcion": "No presenta conductas orientadas a lo estipulado."
+        }
+      ]
+    }
+  ]
+}
