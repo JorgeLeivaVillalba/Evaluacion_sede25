@@ -225,20 +225,20 @@ async function generatePdf() {
 
   content.push({
     table: {
-      widths: ["*", "*", "auto"],
+      widths: [200, 200, 90],
       heights: [22, 55, 55, 55],
       body: [
         [
-          { text: "Oportunidades de mejora/Fortalecimiento", style: "tableHeader",alignment: "center" },
-          { text: "Como", style: "tableHeader" ,alignment: "center" },
-          { text: "Plazo", style: "tableHeader",alignment: "center" },
+          { text: "Oportunidades de mejora", style: "tableHeader",alignment: "left" },
+          { text: "Como", style: "tableHeader" ,alignment: "left" },
+          { text: "Plazo", style: "tableHeader",alignment: "left" },
         ],
         [forta1 || " ", forta1Como || " ", forta1Plazo || " "],
         [forta2 || " ", forta2Como || " ", forta2Plazo || " "],
         [forta3 || " ", forta3Como || " ", forta3Plazo || " "],
       ],
     },
-    layout: "lightHorizontalLines",
+    
   });
 
   content.push({
